@@ -1,0 +1,2 @@
+execute if entity @s[tag=nosprinting.is_sprinting] run return run execute unless predicate no_sprinting:is_sprinting run function no_sprinting:player_stops_sprinting
+execute if predicate no_sprinting:is_sprinting run function no_sprinting:player_starts_sprinting

@@ -1,0 +1,1 @@
+execute as @a[gamemode=! creative, gamemode=! spectator,tag =! no_sprinting.can_sprint] run function no_sprinting:detect_sprinting
